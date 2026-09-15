@@ -18,6 +18,15 @@ The system functions primarily as **dynamic solar shading and a heat-capture lay
 | **Insulating fluid gap** | The panel + circulation gap buffers the wall assembly, similar in function to a double-skin facade.                                        |
 | **Seasonal tuning**      | Culture density/flow adjusts by season (e.g., dense and slow for summer shading, cleared and fast for winter passive gain).                |
 
+Practical Constraints
+• Freeze risk: circulating fluid needs heat-trace or drain-down protection in cold climates
+• Maintenance: panels need periodic cleaning (biofouling, algae die-off), so plan for accessible mounting
+• Cost/complexity: pumps, sensors, and dosing add real mechanical overhead versus standard shading
+• Structural load: fluid-filled panels are heavy, so need to verify wall/mounting capacity
+• Scale honesty: expect meaningful shading/heat-capture benefit; do not size around oxygen output
+
+## Schematic/Diagrams
+
 <img width="1360" height="920" alt="image" src="https://github.com/user-attachments/assets/065743d4-5365-44b3-b906-fd8c2a643a0d" />
 
 
@@ -28,4 +37,11 @@ The system functions primarily as **dynamic solar shading and a heat-capture lay
 * **Heat exchanger** — coupled to Domestic Hot Water (DHW) preheat or a hydronic buffer tank
 * **CO2 & nutrient dosing** — small automated feed, optionally tied to kitchen/HVAC exhaust CO2
 * **Controller** — monitors panel temperature and culture density; modulates flow and shading response
-* **Overflow/harvest port** — periodic biomass removal to preven
+* **Overflow/harvest port** — periodic biomass removal to prevent
+
+## Reference Precedent
+
+Reference Precedent
+BIQ House, Hamburg (2013) — first built example of an algae facade at building scale, combining shading, solar heat harvesting for hot water, and
+biomass harvesting. Useful as a proof-of-concept reference for panel design and heat-exchange integration, though scaled for a multi-unit building
+rather than a single home.
