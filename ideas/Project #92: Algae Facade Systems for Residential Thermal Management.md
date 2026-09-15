@@ -18,6 +18,9 @@ The system functions primarily as **dynamic solar shading and a heat-capture lay
 | **Insulating fluid gap** | The panel + circulation gap buffers the wall assembly, similar in function to a double-skin facade.                                        |
 | **Seasonal tuning**      | Culture density/flow adjusts by season (e.g., dense and slow for summer shading, cleared and fast for winter passive gain).                |
 
+<img width="1360" height="920" alt="image" src="https://github.com/user-attachments/assets/065743d4-5365-44b3-b906-fd8c2a643a0d" />
+
+
 ## Core Components for a Home Installation
 
 * **Panel array** — sealed glass or UV-stable polycarbonate panels, 3–6 cm thick, on south/west-facing walls
