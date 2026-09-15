@@ -37,7 +37,7 @@ Practical Constraints
 * **Heat exchanger** — coupled to Domestic Hot Water (DHW) preheat or a hydronic buffer tank
 * **CO2 & nutrient dosing** — small automated feed, optionally tied to kitchen/HVAC exhaust CO2
 * **Controller** — monitors panel temperature and culture density; modulates flow and shading response
-* **Overflow/harvest port** — periodic biomass removal to prevent
+* **Overflow/harvest port** — periodic biomass removal to prevent overgrowth and panel fouling
 
 ## Reference Precedent
 
